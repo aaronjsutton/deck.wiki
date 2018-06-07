@@ -104,7 +104,7 @@ deck_free(my_deck);
 // All done with my_deck
 ```
 
-## Examples
+## Examples\
 [F1]: https://github.com/aaronjsutton/deck/blob/master/example/deal.c
 
 A commented example program that creates a deck, shuffles it, then "deals" out cards can be found in
