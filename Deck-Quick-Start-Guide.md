@@ -12,7 +12,7 @@ into you application.
 
 The `deck` structure is the basic represenation of a playing card deck.
 To create a new card deck, you must first allocate space for a deck in your program. 
-To do this, use the `deck_alloc()` function.
+To do this, use the `deck_alloc` function.
 ```c
 deck *my_deck;
 my_deck = deck_alloc();
@@ -26,6 +26,17 @@ deck_fill(my_deck);
 ### Deck Operations
 
 There are several actions that can be done to a deck of cards. 
+
+#### Shuffling
+
 First and foremost, you will likely want to shuffle your deck.
 
-To simulate a standard card shuffle, you can use the `deck_riffle_shuffle` function
+To simulate a standard card shuffle, you can use the `deck_riffle_shuffle` function.
+
+```c
+deck_riffle_shuffle(my_deck);
+```
+
+> *Tip:* For a deck that has just been filled, call this method multiple times for best results.
+
+
