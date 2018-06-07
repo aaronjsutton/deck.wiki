@@ -4,7 +4,7 @@
 
 Install deck simply by including `deck.c` and `shuffle.c` in your source tree.
 The `Makefile` also contains a target for building a static library, and can be embedded 
-into you application.
+into your application.
 
 ## Basics
 
@@ -38,9 +38,9 @@ To simulate a standard card shuffle, you can use the `deck_riffle_shuffle` funct
 deck_riffle_shuffle(my_deck);
 ```
 
-> *Tip:* For a deck that has just been filled, call this method multiple times for best results.
+> **Tip:** For a deck that has just been filled, call this method multiple times for best results.
 
-A list of avalible algorithms, see [shuffling algorithms][D1]
+A list of avalible algorithms, see [shuffling algorithms][D1].
 
 #### Cutting
 
