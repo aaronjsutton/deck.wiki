@@ -1,14 +1,12 @@
-# Quick Start
-
-## Installation
+# Installation
 
 Install deck simply by including `deck.c` and `shuffle.c` in your source tree.
 The `Makefile` also contains a target for building a static library, and can be embedded 
 into your application.
 
-## Basics
+# Basics
 
-### Creating a Deck
+## Creating a Deck
 
 The `deck` structure is the basic represenation of a playing card deck.
 To create a new card deck, you must first allocate space for a deck in your program. 
@@ -23,11 +21,11 @@ Once a deck has been allocated, it can be filled with cards. The function `deck_
 deck_fill(my_deck);
 ```
 
-### Deck Operations
+## Deck Operations
 
 There are several actions that can be done to a deck of cards. 
 
-#### Shuffling
+### Shuffling
 [D1]: https://docs.aaronjsutton.com/deck/shuffle_8c.html
 
 First and foremost, you will likely want to shuffle your deck.
@@ -42,7 +40,7 @@ deck_riffle_shuffle(my_deck);
 
 A list of avalible algorithms, see [shuffling algorithms][D1].
 
-#### Cutting
+### Cutting
 
 A deck can be cut in half using the `deck_cut` function. This function returns a `*deck` to one half, while modifying
 the pass in `*deck` in place.
@@ -54,7 +52,7 @@ other_half = deck_cut(my_deck);
 ```
 `my_deck` and `other_half` now contain an equal amount of cards.
 
-#### Picking and Drawing Cards
+### Picking and Drawing Cards
 [D2]: https://docs.aaronjsutton.com/deck/structcard.html
 
 Playing cards are represented using the [`card`][D2] structure.
@@ -83,7 +81,7 @@ drawn_card = deck_draw(my_deck);
 `drawn_card` is now the top card in `my_deck`. 
 `my_deck` no longer contains `drawn_card`.
 
-####  Adding Cards
+###  Adding Cards
 [D3]: https://docs.aaronjsutton.com/deck/deck_8h.html
 
 Cards can be added to a deck using `deck_add`.
@@ -104,7 +102,7 @@ deck_free(my_deck);
 // All done with my_deck
 ```
 
-## Examples\
+# Examples
 [F1]: https://github.com/aaronjsutton/deck/blob/master/example/deal.c
 
 A commented example program that creates a deck, shuffles it, then "deals" out cards can be found in
