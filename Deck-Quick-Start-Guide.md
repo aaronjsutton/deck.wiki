@@ -117,7 +117,7 @@ Examples:
 Examples:
 - ♠ Ace
 - ♣ 5
-- ♦ Diamond
+- ♦ Jack
 	
 
 # Examples
