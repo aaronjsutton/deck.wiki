@@ -102,6 +102,24 @@ deck_free(my_deck);
 // All done with my_deck
 ```
 
+## Card Descriptions
+
+You can obtain printable strings that describe a card using
+`card_ascii` and `card_unicode`.
+
+`card_ascii` returns a `char*` in a purely ASCII format: `[rank] of [suit]`
+Examples:
+	- Ace of spades
+	- 5 of clubs
+	- Jack of diamonds
+	
+`card_unicode` is similar except the `char*` it returns contains Unicode code points.
+Examples:
+	- ♠ Ace
+	- ♣ 5
+	- ♦ Diamond
+	
+
 # Examples
 [F1]: https://github.com/aaronjsutton/deck/blob/master/example/deal.c
 
