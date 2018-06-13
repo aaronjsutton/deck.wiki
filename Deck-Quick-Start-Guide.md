@@ -1,10 +1,10 @@
 # Installation
 
-Install deck by first building the library using 
+Install deck by first building the library with: 
 ```
 make
 ```
-Then install it with
+Then install it with:
 ```
 make install
 ```
