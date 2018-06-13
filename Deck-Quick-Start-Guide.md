@@ -1,10 +1,13 @@
 # Installation
 
 Install deck by first building the library using 
-  $ make
-
+```
+make
+```
 Then install it with
-  $ make install
+```
+make install
+```
 
 > Depending on your OS, you may need to be root to run `make install`
 
