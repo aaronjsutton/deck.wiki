@@ -1,8 +1,12 @@
 # Installation
 
-Install deck simply by including `deck.c` and `shuffle.c` in your source tree.
-The `Makefile` also contains a target for building a static library, and can be embedded 
-into your application.
+Install deck by first building the library using 
+  $ make
+
+Then install it with
+  $ make install
+
+> Depending on your OS, you may need to be root to run `make install`
 
 # Basics
 
